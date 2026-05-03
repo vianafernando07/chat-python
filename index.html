@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Chat</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+</head>
+
+<body>
+
+  <div id="login">
+    <div class="login-container">
+      <h1>Chat</h1>
+      <p>Entre para continuar</p>
+      <input id="name" placeholder="Seu nome">
+      <button onclick="join()">Entrar</button>
+    </div>
+  </div>
+
+  <div id="app">
+
+    <aside id="sidebar">
+      <h3>Conversas</h3>
+      <ul id="users"></ul>
+    </aside>
+
+    <main id="chat">
+      <header id="header">🌍 Público</header>
+
+      <section id="messages"></section>
+
+      <div id="input-area">
+        <input id="msg" placeholder="Digite uma mensagem">
+        <label for="fileInput" class="file-btn">📎</label>
+        <input type="file" id="fileInput" hidden>
+        <button onclick="send()">Enviar</button>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
